@@ -1,0 +1,17 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Complete the make.fun bounty The Pillow's Alibi: One Funny Line end to end: read the brief exactly, write a genuinely unique funny one-liner different from common entries, use a public repository and an honest transcript, submit signing only the entry message with an empty wallet (no deposit, no signing of funds), and verify the receipt/status. Personal account details omitted.",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "withheld",
+    "why": "The private agent system prompt is not part of the uploaded entry record."
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": []
+}
